@@ -8,7 +8,7 @@ export default function SiteFooter() {
           <Link to="/" className="site-footer-logo" aria-label="NDC home">
             <img
               className="site-footer-logo-image"
-              src="/ndc-logo.jpeg"
+              src={`${import.meta.env.BASE_URL}ndc-logo.jpeg`}
               alt="Nigeria Democratic Congress logo"
               width="56"
               height="68"
