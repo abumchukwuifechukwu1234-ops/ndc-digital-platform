@@ -22,7 +22,7 @@ function NotFound() {
 
 export default function Router() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/ndc-digital-platform">
 
       <Routes>
 
