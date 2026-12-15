@@ -23,7 +23,7 @@ export default function SiteHeader() {
         <Link to="/" className="site-brand" onClick={closeMenu} aria-label="NDC home">
           <img
             className="site-brand-image"
-            src="/ndc-logo.jpeg"
+            src={`${import.meta.env.BASE_URL}ndc-logo.jpeg`}
             alt="Nigeria Democratic Congress logo"
             width="52"
             height="64"
@@ -72,3 +72,4 @@ export default function SiteHeader() {
     </header>
   );
 }
+//<img src="/ndc-logo.jpeg" alt="NDC logo" width="52" height="64" />
