@@ -169,8 +169,14 @@ function App() {
             </div>
           </div>
 
-          <div className="hero-visual" aria-label="A group of professionals collaborating around a table">
-            <div className="hero-image" />
+          <div className="hero-visual" aria-label="Nigerian students at an education and community event">
+            <div
+              className="hero-image"
+              style={{
+                backgroundImage:
+                  'url("https://images.unsplash.com/photo-1632215863153-0dae7657d0a9?auto=format&fit=crop&fm=jpg&q=85&w=1800")',
+              }}
+            />
             <div className="hero-image-shade" />
             <div className="hero-caption">
               <span className="caption-icon"><Users size={19} /></span>
@@ -178,6 +184,14 @@ function App() {
               <ArrowUpRight className="caption-arrow" size={19} />
             </div>
             <div className="hero-side-label">NIGERIA <span>•</span> DIGITAL SERVICES</div>
+            <a
+              className="hero-photo-credit"
+              href="https://unsplash.com/photos/a-group-of-young-men-standing-next-to-each-other-Z-KCM4gK8C8"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Photo: Emmanuel Ikwuegbu / Unsplash
+            </a>
           </div>
         </section>
 
@@ -197,6 +211,57 @@ function App() {
             <span><strong>PVC information</strong><small>Access official INEC resources</small></span>
             <ArrowUpRight size={18} />
           </a>
+        </section>
+
+        <section className="featured-leadership-section section-wrap" id="featured-leadership">
+          <div className="services-heading">
+            <div>
+              <div className="eyebrow eyebrow-muted"><span /> NDC 2027 PRESIDENTIAL TICKET</div>
+              <h2>Meet the candidates.</h2>
+              <p>Introducing the Nigeria Democratic Congress candidates for the 2027 general election.</p>
+            </div>
+            <span className="services-count">NATIONAL CANDIDATES</span>
+          </div>
+
+          <div className="featured-candidate-grid">
+            <article className="featured-candidate-card">
+              <img
+                className="featured-candidate-image"
+                src="https://upload.wikimedia.org/wikipedia/commons/0/0d/H.E._Peter_Obi.jpg"
+                alt="Peter Obi"
+                loading="lazy"
+              />
+              <div className="featured-candidate-copy">
+                <span className="featured-candidate-role">Presidential Candidate</span>
+                <h3>Peter Obi</h3>
+                <p>Named by the NDC as its presidential candidate for the 2027 general election.</p>
+                <small className="featured-candidate-credit">
+                  Photo: <a href="https://commons.wikimedia.org/wiki/File:H.E._Peter_Obi.jpg" target="_blank" rel="noreferrer">Dgr8Josh / Wikimedia Commons</a> · CC BY 4.0
+                </small>
+              </div>
+            </article>
+
+            <article className="featured-candidate-card">
+              <img
+                className="featured-candidate-image"
+                src="https://upload.wikimedia.org/wikipedia/commons/8/81/Rabiu_Kwankwaso_%28cropped%29.jpg"
+                alt="Rabiu Musa Kwankwaso"
+                loading="lazy"
+              />
+              <div className="featured-candidate-copy">
+                <span className="featured-candidate-role">Vice-Presidential Candidate</span>
+                <h3>Rabiu Musa Kwankwaso</h3>
+                <p>Named by the NDC as its vice-presidential candidate for the 2027 general election.</p>
+                <small className="featured-candidate-credit">
+                  Photo: <a href="https://commons.wikimedia.org/wiki/File:Rabiu_Kwankwaso_(cropped).jpg" target="_blank" rel="noreferrer">Voice of America / Wikimedia Commons</a> · Public domain in the United States
+                </small>
+              </div>
+            </article>
+          </div>
+
+          <p className="featured-leadership-source">
+            Candidate roles: <a href="https://www.channelstv.com/2026/10/25/ndc-unveils-campaign-council-names-dickson-obi-kwankwaso-as-members/" target="_blank" rel="noreferrer">NDC campaign council announcement, reported by Channels Television on 25 October 2026</a>.
+          </p>
         </section>
 
         <section className="services-section section-wrap" id="services">

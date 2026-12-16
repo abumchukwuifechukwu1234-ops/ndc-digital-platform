@@ -5280,3 +5280,153 @@ h1, h2, h3 { font-family: 'Manrope', sans-serif; }
 .application-shell .contact-footer {
   display: none !important;
 }
+/* NDC HOMEPAGE IMAGE AND CANDIDATE SECTION */
+.hero-photo-credit {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  z-index: 5;
+  display: inline-block;
+  max-width: calc(100% - 28px);
+  padding: 6px 9px;
+  border-radius: 7px;
+  background: rgba(15, 20, 45, 0.72);
+  color: #ffffff;
+  font-size: 10px;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.featured-leadership-section {
+  padding-top: 24px;
+  padding-bottom: 76px;
+}
+
+.featured-candidate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.featured-candidate-card {
+  display: grid;
+  grid-template-columns: minmax(135px, 41%) minmax(0, 1fr);
+  min-height: 280px;
+  overflow: hidden;
+  border: 1px solid #e5e7ef;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 16px 38px rgba(20, 28, 65, 0.07);
+}
+
+.featured-candidate-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  object-position: center top;
+  background: #eef0f5;
+}
+
+.featured-candidate-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: 22px;
+}
+
+.featured-candidate-role {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: #eef0ff;
+  color: #343d91;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.featured-candidate-copy h3 {
+  margin: 14px 0 9px;
+  color: #171a2d;
+  font-size: clamp(20px, 2.2vw, 27px);
+  line-height: 1.12;
+}
+
+.featured-candidate-copy p {
+  margin: 0 0 18px;
+  color: #6d7282;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.featured-candidate-credit {
+  margin-top: auto;
+  color: #777d8c;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.featured-candidate-credit a,
+.featured-leadership-source a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.featured-leadership-source {
+  margin: 18px 0 0;
+  color: #777d8c;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .featured-candidate-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .featured-leadership-section {
+    padding-top: 14px;
+    padding-bottom: 52px;
+  }
+
+  .featured-candidate-card {
+    grid-template-columns: 112px minmax(0, 1fr);
+    min-height: 224px;
+  }
+
+  .featured-candidate-image {
+    min-height: 224px;
+  }
+
+  .featured-candidate-copy {
+    padding: 14px 13px;
+  }
+
+  .featured-candidate-role {
+    padding: 6px 8px;
+    font-size: 8px;
+  }
+
+  .featured-candidate-copy h3 {
+    margin: 10px 0 7px;
+    font-size: 18px;
+  }
+
+  .featured-candidate-copy p {
+    margin-bottom: 12px;
+    font-size: 12px;
+  }
+
+  .featured-candidate-credit {
+    font-size: 9px;
+  }
+}
