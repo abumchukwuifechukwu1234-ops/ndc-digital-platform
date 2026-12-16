@@ -174,7 +174,7 @@ function App() {
               className="hero-image"
               style={{
                 backgroundImage:
-                  'url("https://images.unsplash.com/photo-1632215863153-0dae7657d0a9?auto=format&fit=crop&fm=jpg&q=85&w=1800")',
+                  'url("https://images.pexels.com/photos/32408520/pexels-photo-32408520/free-photo-of-group-of-young-adults-smiling-outdoors.jpeg?auto=compress&cs=tinysrgb&w=1800")'
               }}
             />
             <div className="hero-image-shade" />
